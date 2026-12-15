@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facundo Torino — Ventas, datos e inteligencia artificial</title>
+  <meta name="description" content="Facundo Torino: ventas, datos e inteligencia artificial. Experiencia, estudios, proyectos y contacto." />
+  <meta name="theme-color" content="#f6f5f1" />
+  <meta property="og:title" content="Facundo Torino — Ventas, datos e inteligencia artificial" />
+  <meta property="og:description" content="Facundo Torino: ventas, datos e inteligencia artificial. Experiencia, estudios, proyectos y contacto." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+</head>
+<body>
+  <a class="skip" href="#sobre-mi">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo" data-field="nombre"></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span>
+      </button>
+      <nav id="navMenu" class="nav__menu">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#que-hago">Qué hago</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Hola, soy</p>
+          <h1 data-field="nombre"></h1>
+          <p class="hero__rol" data-field="rol"></p>
+          <p class="hero__bajada" data-field="bajada"></p>
+          <div class="hero__actions">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contactame</a>
+          </div>
+        </div>
+        <div class="hero__photo" id="heroFoto"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="sobre-mi">
+      <div class="container">
+        <h2 class="section__title"><span>I</span> Sobre mí</h2>
+        <div class="about">
+          <div class="about__text" id="sobreMi"></div>
+          <dl class="about__facts" id="datos"></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="que-hago">
+      <div class="container">
+        <h2 class="section__title"><span>II</span> Qué hago hoy</h2>
+        <div class="cards" id="queHago"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="experiencia">
+      <div class="container">
+        <h2 class="section__title"><span>III</span> Experiencia</h2>
+        <ol class="timeline" id="experienciaLista"></ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="estudios">
+      <div class="container">
+        <h2 class="section__title"><span>IV</span> Estudios</h2>
+        <ol class="timeline" id="estudiosLista"></ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="proyectos">
+      <div class="container">
+        <h2 class="section__title"><span>V</span> Proyectos</h2>
+        <div class="projects" id="proyectosGrid"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contacto">
+      <div class="container contact">
+        <h2 class="section__title"><span>VI</span> Contacto</h2>
+        <p class="contact__text" id="contactoTexto"></p>
+        <a class="contact__email" id="contactoEmail"></a>
+        <ul class="contact__social" id="redes"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> <span data-field="nombre"></span></div>
+  </footer>
+
+  <script src="js/data.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
