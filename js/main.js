@@ -39,7 +39,7 @@
         (t) => `<li class="timeline__item">
         <span class="timeline__period">${esc(t.periodo)}</span>
         <h3>${esc(t.titulo)}</h3>
-        <p class="timeline__place">${esc(t.lugar)}</p>
+        <p class="timeline__place">${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.lugar)} ↗</a>` : esc(t.lugar)}</p>
         <p>${esc(t.texto)}</p>
       </li>`
       )

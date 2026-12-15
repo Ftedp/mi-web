@@ -257,3 +257,7 @@ p { margin: 0; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Link en el lugar de la experiencia (ej. Remanso IA) */
+.timeline__place a { color: var(--accent); font-weight: 600; transition: color .2s; }
+.timeline__place a:hover { color: var(--accent-strong); text-decoration: underline; text-underline-offset: 4px; }

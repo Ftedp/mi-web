@@ -8,7 +8,7 @@
 const DATA = {
   nombre: "Facundo Torino",
   iniciales: "FT",
-  rol: "Ventas, datos e inteligencia artificial",
+  rol: "Inteligencia artificial, automatizaciones y datos",
   bajada:
     "Implemento soluciones de IA para empresas desde Remanso IA · Tecnicatura Universitaria en Inteligencia Artificial, UNR.",
   foto: "img/perfil.png", // vacío = se muestran las iniciales
@@ -44,7 +44,7 @@ const DATA = {
 
   // Experiencia laboral, de más reciente a más antigua
   experiencia: [
-    { periodo: "2026 — hoy", titulo: "Fundador e implementador de IA", lugar: "Remanso IA", texto: "Emprendimiento propio: relevo los procesos de cada empresa y diseño e implemento soluciones con IA, como agentes, sistemas multiagente y automatizaciones con n8n, además de capacitaciones para equipos." },
+    { periodo: "2026 — hoy", titulo: "Fundador e implementador de IA", lugar: "Remanso IA", url: "https://remansoia.com.ar", texto: "Emprendimiento propio: relevo los procesos de cada empresa y diseño e implemento soluciones con IA, como agentes, sistemas multiagente y automatizaciones con n8n, además de capacitaciones para equipos." },
     { periodo: "dic 2026 — hoy", titulo: "Analista de datos", lugar: "Cáritas Rosario", texto: "Tablero en Looker Studio para seguir las donaciones de la sede central." },
     { periodo: "feb 2025 — hoy", titulo: "Ejecutivo comercial", lugar: "Diesel Rectificaciones", texto: "Venta de repuestos en mostrador y por teléfono, presupuestos, seguimiento hasta el cierre y registro de cada reparación en una base de datos hasta la entrega." },
     { periodo: "mar — dic 2024", titulo: "SDR (Sales Development Representative)", lugar: "Syloper · Polo Tecnológico Rosario", texto: "Prospección y calificación de leads para software a medida, contacto por llamadas, mail y WhatsApp, y coordinación de reuniones exploratorias." },
@@ -94,6 +94,7 @@ const DATA = {
     texto: "¿Tenés una propuesta, un proyecto o una pregunta? Escribime y lo charlamos.",
     email: "facundo.torino7@gmail.com",
     redes: [
+      { nombre: "Remanso IA", url: "https://remansoia.com.ar" },
       { nombre: "LinkedIn", url: "https://linkedin.com/in/facundo-torino" },
       { nombre: "GitHub", url: "https://github.com/Ftedp" },
     ],
