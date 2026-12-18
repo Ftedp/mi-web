@@ -92,7 +92,7 @@ const DATA = {
 
   contacto: {
     texto: "¿Tenés una propuesta, un proyecto o una pregunta? Escribime y lo charlamos.",
-    email: "facundo.torino7@gmail.com",
+    email: "contacto@remansoia.com.ar",
     redes: [
       { nombre: "Remanso IA", url: "https://remansoia.com.ar" },
       { nombre: "LinkedIn", url: "https://linkedin.com/in/facundo-torino" },
